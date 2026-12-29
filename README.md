@@ -7,6 +7,10 @@ This is the official publication-facing repository for approved, publication-gra
 
 > **Current status:** Publication catalogue initialized. No manuscript has yet passed the release gate for this repository. A listed white paper is not automatically journal peer-reviewed; each release reports its actual review status, venue and evidence.
 
+## Browse the library
+
+Start with the [public research and engineering catalogue](CATALOG.md): verified external publication records, public research reading paths, and executable technical repositories. Linked existing material is distinguished from newly released manuscripts.
+
 ## Research map
 
 | Discipline / programme | Research connection | Publication requirement |
