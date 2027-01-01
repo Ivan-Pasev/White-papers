@@ -17,6 +17,8 @@ A reading map connecting published research, public working documents and inspec
 | [Digital Fabrica Theory — public foundations](https://ivanpasev.com/02-foundations/digital-fabrica-theory) | Architecture and research exposition | Systems architects; cybernetics researchers |
 | [Technology architecture](https://ivanpasev.com/technology) | Public technical overview; specifications, candidate systems and status boundaries | Engineers, technology partners |
 | [Scientific publications and monographs](https://ivanpasev.com/publications) | Public index of working papers, pre-submission work and technical reports; see individual status | Researchers, reviewers |
+| [FQFT Paper I — Scale-First Spectral Field Formalism](https://ivanpasev.com/03-research/fqft-paper-i) and [artifact map](https://ivanpasev.com/03-research/fqft-artifact-map) | Author's public research and reproducibility routes; external Zenodo metadata not independently retrieved, no DOI or peer-review status inferred | Mathematical physics researchers; reviewers |
+| [DFT 2.0 scientific extensions](https://www.digital-fabrica.com/theory/scientific-extensions) | Public explanatory reader on the distinct FQFT, TFR and OMT research lineages; not a manuscript release | Systems architects; research reviewers |
 | [Professional profile](https://ivanpasev.com/about) | Author's professional and research trajectory | Partners, collaborators, technical leadership |
 
 ## 3 · Technical papers with inspectable implementations
