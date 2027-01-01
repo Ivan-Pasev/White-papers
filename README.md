@@ -11,6 +11,8 @@ This is the official publication-facing repository for approved, publication-gra
 
 Start with the [public research and engineering catalogue](CATALOG.md): verified external publication records, public research reading paths, and executable technical repositories. Linked existing material is distinguished from newly released manuscripts.
 
+For an introductory learning or engineering route, see the public [DFT Community](https://github.com/Ivan-Pasev/DFT-Community) and [DFT Navigator](https://nav.digital-fabrica.com/). They provide reading paths and educational exercises; this repository remains the distinct publication-facing catalogue, and these links do not admit any new manuscript.
+
 ## Research map
 
 | Discipline / programme | Research connection | Publication requirement |
